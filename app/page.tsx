@@ -216,7 +216,7 @@ export default function Home() {
           <p className="mt-7 max-w-2xl text-sm leading-6 text-[#9fb8b0]">MyResolveCenter provides guidance and document-preparation tools. It does not guarantee a refund or provide legal representation.</p>
         </div>
       </section>
-      <footer className="border-t border-[#dce5e1] bg-white py-8"><div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 text-sm text-[#65756f] sm:flex-row sm:items-center sm:justify-between sm:px-8"><p>© 2026 MyResolveCenter. A product by Elegant Empire AI.</p><div className="flex flex-wrap gap-5"><a href="/guides" className="hover:text-[#0b6b53]">Refund guides</a><a href="/refunds" className="hover:text-[#0b6b53]">Company guides</a><a href="/privacy" className="hover:text-[#0b6b53]">Privacy</a><a href="/terms" className="hover:text-[#0b6b53]">Terms</a><a href="mailto:contact@myresolvecenter.com" className="hover:text-[#0b6b53]">Support</a></div></div></footer>
+      <footer className="border-t border-[#dce5e1] bg-white py-8"><div className="mx-auto flex max-w-7xl flex-col gap-3 px-5 text-sm text-[#65756f] sm:flex-row sm:items-center sm:justify-between sm:px-8"><p>© 2026 MyResolveCenter.</p><div className="flex flex-wrap gap-5"><a href="/guides" className="hover:text-[#0b6b53]">Refund guides</a><a href="/refunds" className="hover:text-[#0b6b53]">Company guides</a><a href="/privacy" className="hover:text-[#0b6b53]">Privacy</a><a href="/terms" className="hover:text-[#0b6b53]">Terms</a><a href="mailto:contact@myresolvecenter.com" className="hover:text-[#0b6b53]">Support</a></div></div></footer>
     </main>
   );
 }
